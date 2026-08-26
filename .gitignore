@@ -1,0 +1,42 @@
+# Compiled Java Class Files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual Machine Crash Logs
+hs_err_pid*
+replay_pid*
+
+# Build Output Directories
+bin/
+out/
+target/
+build/
+
+# VS Code Configuration
+.vscode/
+
+# IntelliJ IDEA Configuration
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse Configuration
+.metadata
+.classpath
+.project
+.settings/
+
+# OS-Specific Files
+.DS_Store
+Thumbs.db
+desktop.ini
