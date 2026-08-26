@@ -255,27 +255,27 @@ Total Inventory Value : Rs. 366300.00
 
 ### 1. Main Menu
 <p align="center">
-  <img src="https://raw.githubusercontent.com/isrargabol/Java-OOP-Inventory-Management-System/main/screenshots/main-menu.png?raw=true" alt="Main Menu" width="800" />
+  <img src="screenshots/main-menu.png" alt="Main Menu" width="800" />
 </p>
 
 ### 2. Add Product
 <p align="center">
-  <img src="https://raw.githubusercontent.com/isrargabol/Java-OOP-Inventory-Management-System/main/screenshots/add-product.png?raw=true" alt="Add Product" width="800" />
+  <img src="screenshots/add-product.png" alt="Add Product" width="800" />
 </p>
 
 ### 3. Inventory Records Table
 <p align="center">
-  <img src="https://raw.githubusercontent.com/isrargabol/Java-OOP-Inventory-Management-System/main/screenshots/inventory-records.png?raw=true" alt="Inventory Records" width="800" />
+  <img src="screenshots/inventory-records.png" alt="Inventory Records" width="800" />
 </p>
 
 ### 4. Search Product
 <p align="center">
-  <img src="https://raw.githubusercontent.com/isrargabol/Java-OOP-Inventory-Management-System/main/screenshots/search-product.png?raw=true" alt="Search Product" width="800" />
+  <img src="screenshots/search-product.png" alt="Search Product" width="800" />
 </p>
 
 ### 5. Update & Delete Operations
 <p align="center">
-  <img src="https://raw.githubusercontent.com/isrargabol/Java-OOP-Inventory-Management-System/main/screenshots/update-delete-product.png?raw=true" alt="Update and Delete Product" width="800" />
+  <img src="screenshots/update-delete-product.png" alt="Update and Delete Product" width="800" />
 </p>
 
 ---
