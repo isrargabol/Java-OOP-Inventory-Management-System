@@ -139,6 +139,10 @@ public class Main {
         } else if (searchChoice == 2) {
             System.out.print("Enter Product Name/Keyword: ");
             String keyword = scanner.nextLine().trim();
+            if (keyword.isEmpty()) {
+                System.out.println("Error: Search keyword cannot be empty.");
+                return;
+            }
             List<Product> results = inventory.searchByName(keyword);
 
             if (results.isEmpty()) {
